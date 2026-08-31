@@ -1,0 +1,125 @@
+/* GENERAL PAGE */
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+
+/* HEADER */
+
+header {
+    background-color: #1f3c5b;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+
+/* NAVIGATION */
+
+nav {
+    background-color: #333;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+
+/* SECTIONS */
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+
+/* IMAGE */
+
+img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 15px;
+}
+
+
+/* BUTTONS */
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+
+/* FORM */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+input,
+textarea {
+    padding: 10px;
+    border: 1px solid #999;
+    border-radius: 4px;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+
+/* ERROR MESSAGES */
+
+.error {
+    color: #b00020;
+    font-size: 0.9rem;
+    margin: 0 0 10px 0;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.error {
+    color: #b00020;
+    font-size: 0.9rem;
+    margin-top: 4px;
+}
